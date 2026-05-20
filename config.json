@@ -1,0 +1,39 @@
+{
+  "gameModes": {
+    "classic": {
+      "label": "经典",
+      "duration": 25000,
+      "goldenChance": 0.08,
+      "bombChance": 0.06
+    },
+    "blitz": {
+      "label": "闪电",
+      "duration": 15000,
+      "goldenChance": 0.12,
+      "bombChance": 0.1
+    },
+    "zen": {
+      "label": "禅",
+      "duration": 60000,
+      "goldenChance": 0.1,
+      "bombChance": 0.03
+    }
+  },
+  "icons": {
+    "normal": "mygame/normal.jpg.png",
+    "hit": "mygame/hit.jpg.png"
+  },
+  "backgroundMusic": {
+    "enabled": true,
+    "type": "generated",
+    "file": null,
+    "preset": "ymca",
+    "volume": 0.8
+  },
+  "difficulty": {
+    "minShowTime": 350,
+    "maxShowTime": 850,
+    "extraMoleStart": 0.5,
+    "triMoleStart": 0.8
+  }
+}
